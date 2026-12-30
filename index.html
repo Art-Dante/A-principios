@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <audio id="musica-fondo" loop preload="auto">
+    <source src="msc.mp3" type="audio/mpeg">
+    <source src="msc.wav" type="audio/wav">
+    <source src="msc.ogg" type="audio/ogg">
+  </audio>
+
+  <audio id="sfx-click" preload="auto">
+    <source src="Click.mp3" type="audio/mpeg">
+    <source src="Click.wav" type="audio/wav">
+    <source src="Click.ogg" type="audio/ogg">
+  </audio>
+
+  <button id="btn-musica" type="button" onclick="alternarMusica()">🔇 Música: OFF</button>
+
+  <section id="escena-inicio" class="escena activa">
+    <div class="mitad-derecha">
+      <h1 class="texto-inicio">Te había preparado algunas cosas pero solo quedo una carta. ¿Quieres leerla?</h1>
+
+      <div class="contenedor-botones">
+        <button class="btn-img" id="btn-si" type="button" onclick="elegirSi()" aria-label="Sí">
+          <img src="B%20SI.png" alt="Sí" data-exts="png,jpg,jpeg,webp" onerror="intentarSiguienteExt(this, 'B%20SI')">
+        </button>
+        <button class="btn-img" id="btn-no" type="button" onclick="elegirNo()" aria-label="No">
+          <img src="B%20NO.png" alt="No" data-exts="png,jpg,jpeg,webp" onerror="intentarSiguienteExt(this, 'B%20NO')">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="escena-escritorio" class="escena">
+    <div class="comic-notificacion" onclick="abrirComputadora()">
+      <div class="comic-titulo">¡Te llegaron 2 mensajes!</div>
+      <div class="comic-eliminado">Mensaje 1 eliminado</div>
+      <div class="comic-hint">Toca la computadora</div>
+    </div>
+
+    <button
+      class="hotspot-laptop"
+      type="button"
+      onclick="abrirComputadora()"
+      aria-label="Interactuar con la computadora">
+    </button>
+  </section>
+
+  <section id="escena-carta" class="escena">
+    <button
+      class="hotspot-sobre"
+      type="button"
+      onclick="toggleCarta()"
+      aria-label="Abrir carta">
+    </button>
+
+    <div id="modal-carta" class="modal-carta oculto">
+      <div class="carta-papel">
+        <button class="btn-cerrar-carta" type="button" onclick="toggleCarta()">✕</button>
+        <h2>Pamela</h2>
+        <p id="texto-carta"></p>
+
+        <div id="carta-acciones" class="aviso-acciones oculto">
+          <button class="btn-continuar" type="button" onclick="irAlFinal()">Continuar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="escena-no" class="escena fondo-final-base">
+    <div id="paso-no-botones" class="no-controles">
+      <div class="aviso-acciones">
+        <button class="btn-no-aceptar" type="button" onclick="volverDesdeNo()">Atrás</button>
+        <button class="btn-continuar" type="button" onclick="mostrarAvisoBorradoNo()">Continuar</button>
+      </div>
+    </div>
+
+    <div id="aviso-borrado" class="modal-carta oculto">
+      <div class="carta-aviso">
+        <h2>Advertencia</h2>
+        <p>Se eliminará todo y no volverá.</p>
+        <div class="aviso-acciones">
+          <button class="btn-aceptar" type="button" onclick="confirmarBorrado()">Aceptar</button>
+          <button class="btn-no-aceptar" type="button" onclick="cancelarBorrado()">No aceptar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="estado-borrado-final" class="estado-borrado-final oculto">
+      <p class="texto-borrado">El contenido ha sido eliminado.</p>
+    </div>
+  </section>
+
+  <section id="escena-final" class="escena fondo-final-base"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
