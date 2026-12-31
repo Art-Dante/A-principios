@@ -5,13 +5,12 @@ const CLAVE_BORRADO = "juego_borrado";
 let musicaActiva = false;
 let temporizadorEscritura = null;
 
-const contenidoCarta = `Sé que esto es súper innecesario, pero sé por qué te digo todo esto. Quizá habría sido mejor que hubieras decidido borrarlo, pero hay tantas cosas que quizá no supe expresarme, quizá me faltó entenderte mejor. Lo sabía, pero a veces la emoción me ganaba y no encontraba la manera correcta de hacer las cosas.
+const contenidoCarta = `Sé que esto es súper innecesario, pero sé por qué te digo todo esto. Quizá habría sido mejor que hubieras decidido borrarlo, pero hay tantas cosas que, a lo mejor, quizá no supe expresarme, quizá me faltó entenderte mejor. Lo sabía, pero a veces la emoción me ganaba y no encontraba la manera correcta de hacer las cosas.
 
-Y sabes que te extrañé muchísimo. Hubo momentos en los que habría dado cualquier cosa por volver a conversar contigo como antes.
-No todo fue perfecto, lo sé. También hubo errores, momentos difíciles y cosas que nos hicieron daño. Pero jamás voy a negar que, al final de cuentas, fuiste alguien a quien amé de verdad.
-Es curioso cómo uno termina extrañando cosas tan sencillas. Una manera de hablar, una palabra, una costumbre o simplemente estar el uno para el otro. No sé si alguna vez dimensionaste lo importante que fuiste para mí, pero espero que al menos una vez hayas podido sentir lo mucho que intentaba demostrártelo.
+Y sabes que te extrañé muchísimo. Hubo momentos en los que habría dado cualquier cosa por volver a conversar contigo como antes. Y se que no todo fue perfecto, lo sé. También hubo errores, momentos difíciles y cosas que nos hicieron daño. Pero jamás voy a negar que, al final de cuentas, fuiste alguien a quien amé de verdad.
+Es curioso cómo uno termina extrañando cosas tan sencillas que jamas pense extrañar. Una manera de hablar, una palabra, una costumbre o simplemente estar el uno para el otro. Pero no sé si alguna vez dimensionaste lo importante que fuiste para mí, pero espero que al menos una vez hayas podido sentir lo mucho que intentaba demostrártelo.
 
-Y no tuvo un buen final. No nos dimos oportunidad de nada. Me fui, aunque me habría encantado conocer esa nueva versión de ti, saber de tus cambios, de tus nuevos gustos y de todas esas cosas que no conocía. Te prometí muchas cosas que ahora ya no van a cumplirse y, aunque me habría gustado que fuera diferente, entiendo que las cosas tomaron otro rumbo.
+Y no tuvo un buen final. No nos dimos oportunidad de nada. Me fui, aunque me habría encantado conocer esa nueva versión de ti, saber de tus cambios, de tus nuevos gustos y saber como llevaria la platica. Al final te prometí muchas cosas que ahora ya no van a cumplirse y, aunque me habría gustado que fuera diferente, entiendo que las cosas tomaron otro rumbo.
 
 Pero de todo corazón, espero que te vaya increíble. Que cumplas cada uno de esos sueños que me contabas con tanta alegría, que no te satures ni te estreses demasiado por tus compañeros o tu familia, que tengas motivos para sonreír incluso en los días complicados y que nunca te falten personas que te quieran bonito.
 
@@ -25,7 +24,7 @@ No espero una respuesta, tampoco quiero que estas palabras te hagan sentir que t
 
 Me quedo con todo, acepto lo que no pudo ser y espero que te vaya tan, pero tan bien, que estés ocupada cumpliendo tus sueños y creciendo como lo has estado haciendo.
 Te deseo todo lo bonito que pueda ofrecerte la vida.
-Cuídate muchísimo. No dejes de perseguir lo que quieres, no pierdas esa ilusión con la que me contabas tus planes y nunca dudes de lo mucho que vales.
+Cuídate muchísimo niña. No dejes de perseguir lo que quieres, no pierdas esa ilusión con la que me contabas tus planes y nunca dudes de lo mucho que vales.
 
 Fuiste alguien muy especial para mí y sé que siempre habrá una parte de mí en la que estarás presente.
 
