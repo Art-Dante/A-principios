@@ -30,7 +30,7 @@ Fuiste alguien muy especial para mí y sé que siempre habrá una parte de mí e
 
 Y aunque nuestra historia ya no continúe, eso no cambia lo que significaste para mí.
 
-Y de mi parte gracias por haber coincidido conmigo.`;
+Y de mi parte gracias por haber coincidido conmigo. Ten un exelente año.`;
 
 function intentarSiguienteExt(img, baseName) {
   const lista = (img.dataset.exts || "").split(",").filter(Boolean);
